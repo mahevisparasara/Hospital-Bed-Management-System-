@@ -1,0 +1,81 @@
+// src/data/activityLog.js
+// ─────────────────────────────────────────────────────────────────────────────
+// BACKEND INTEGRATION:
+//   Replace with: GET /api/hospital/:id/activity-log
+//   Expected response: Array of ActivityEntry objects
+// ─────────────────────────────────────────────────────────────────────────────
+
+export const ACTIVITY_LOG = [
+  {
+    id: 1,
+    colour: "red",
+    icon: "⚠",
+    title: "Oxygen Beds — Critical Low (5 available)",
+    description: "Decreased from 8 → 5. Surge in respiratory patients post afternoon OPD.",
+    time: "Today, 2:45 PM",
+    updatedBy: "Dr. R. Patel",
+    bedType: "Oxygen",
+    previous: 8,
+    current: 5,
+  },
+  {
+    id: 2,
+    colour: "green",
+    icon: "✓",
+    title: "ICU Beds Updated — 12 Available",
+    description: "3 patients discharged after morning rounds. Beds sanitised and available.",
+    time: "Today, 11:30 AM",
+    updatedBy: "Admin",
+    bedType: "ICU",
+    previous: 9,
+    current: 12,
+  },
+  {
+    id: 3,
+    colour: "yellow",
+    icon: "~",
+    title: "General Beds — Limited (37 available)",
+    description: "High OPD turnover. Reduced from 52 → 37 during morning shift.",
+    time: "Today, 9:00 AM",
+    updatedBy: "Dr. K. Shah",
+    bedType: "General",
+    previous: 52,
+    current: 37,
+  },
+  {
+    id: 4,
+    colour: "blue",
+    icon: "i",
+    title: "Ventilators — Maintenance Check Cleared",
+    description: "9 ventilators confirmed operational. 2 units cleared by Biomedical Dept.",
+    time: "Yesterday, 6:00 PM",
+    updatedBy: "Biomedical Dept",
+    bedType: "Ventilator",
+    previous: 7,
+    current: 9,
+  },
+  {
+    id: 5,
+    colour: "green",
+    icon: "✓",
+    title: "Nightly Audit Completed — All Types Reconciled",
+    description: "End-of-day audit by nursing supervisor. All bed counts verified across wards.",
+    time: "Yesterday, 11:00 PM",
+    updatedBy: "Auto-generated",
+    bedType: "All",
+    previous: null,
+    current: null,
+  },
+  {
+    id: 6,
+    colour: "red",
+    icon: "⚠",
+    title: "General Beds — Full Capacity Reached",
+    description: "Emergency ward at capacity. Diversion protocol activated for 2 hours.",
+    time: "2 days ago, 3:20 PM",
+    updatedBy: "Dr. A. Mehta",
+    bedType: "General",
+    previous: 3,
+    current: 0,
+  },
+];
